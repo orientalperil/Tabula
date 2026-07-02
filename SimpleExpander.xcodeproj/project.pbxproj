@@ -7,23 +7,23 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		6DA8C4050FF7F74E88E74C4E /* SimpleExpanderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA1DDE69895085B6E3A7087 /* SimpleExpanderApp.swift */; };
-		EE9D414D8BD2DCE1399E3D8F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6953D7D80BB93984E8F7ECEA /* AppDelegate.swift */; };
 		01F0C4465250862F2A443791 /* ExpansionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88BBB5E7D0740EEA80B9EB0D /* ExpansionEngine.swift */; };
 		1E641B9717B6A4A226F62156 /* SnippetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */; };
+		6DA8C4050FF7F74E88E74C4E /* SimpleExpanderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA1DDE69895085B6E3A7087 /* SimpleExpanderApp.swift */; };
 		875C01DE0320054533C3241A /* SnippetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C2B5FC9C603D58790B2219 /* SnippetListView.swift */; };
 		9CC6A9A19F9D0D4F05868B13 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 17E28FF07D5AA917786D4583 /* Assets.xcassets */; };
+		EE9D414D8BD2DCE1399E3D8F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6953D7D80BB93984E8F7ECEA /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		3DA1DDE69895085B6E3A7087 /* SimpleExpanderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SimpleExpanderApp.swift"; sourceTree = "<group>"; };
-		6953D7D80BB93984E8F7ECEA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
-		88BBB5E7D0740EEA80B9EB0D /* ExpansionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExpansionEngine.swift"; sourceTree = "<group>"; };
-		C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SnippetStore.swift"; sourceTree = "<group>"; };
-		F4C2B5FC9C603D58790B2219 /* SnippetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SnippetListView.swift"; sourceTree = "<group>"; };
-		39E49E8227C72C87164F7421 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
-		9F5915D47A3C71DEE7958247 /* SimpleExpander.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "SimpleExpander.entitlements"; sourceTree = "<group>"; };
-		17E28FF07D5AA917786D4583 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		17E28FF07D5AA917786D4583 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		39E49E8227C72C87164F7421 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		3DA1DDE69895085B6E3A7087 /* SimpleExpanderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleExpanderApp.swift; sourceTree = "<group>"; };
+		6953D7D80BB93984E8F7ECEA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		88BBB5E7D0740EEA80B9EB0D /* ExpansionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpansionEngine.swift; sourceTree = "<group>"; };
+		9F5915D47A3C71DEE7958247 /* SimpleExpander.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SimpleExpander.entitlements; sourceTree = "<group>"; };
+		C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetStore.swift; sourceTree = "<group>"; };
+		F4C2B5FC9C603D58790B2219 /* SnippetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetListView.swift; sourceTree = "<group>"; };
 		FA40A2B7437C2E6A957FFFE0 /* SimpleExpander.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimpleExpander.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -157,44 +157,24 @@
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				SDKROOT = macosx;
-				SWIFT_VERSION = 5.0;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_TESTABILITY = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"DEBUG=1",
 					"$(inherited)",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
-		};
-		9CC14757ACCA97164F4428B9 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				COPY_PHASE_STRIP = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				SDKROOT = macosx;
-				SWIFT_VERSION = 5.0;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-			};
-			name = Release;
 		};
 		741CB895AB8116AFB85D6369 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -205,6 +185,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 23UD5464HW;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = SimpleExpander/Info.plist;
@@ -228,6 +209,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 23UD5464HW;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = SimpleExpander/Info.plist;
@@ -242,23 +224,43 @@
 			};
 			name = Release;
 		};
+		9CC14757ACCA97164F4428B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		908C4CFCCCA4AE44946BEB66 /* Build configuration list for PBXProject "SimpleExpander" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				58FE97B659808DD5F1B1E931 /* Debug */,
-				9CC14757ACCA97164F4428B9 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		67BCF51F075FA12A596720AD /* Build configuration list for PBXNativeTarget "SimpleExpander" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				741CB895AB8116AFB85D6369 /* Debug */,
 				7BF3723275F2067BAFE8F548 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		908C4CFCCCA4AE44946BEB66 /* Build configuration list for PBXProject "SimpleExpander" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58FE97B659808DD5F1B1E931 /* Debug */,
+				9CC14757ACCA97164F4428B9 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

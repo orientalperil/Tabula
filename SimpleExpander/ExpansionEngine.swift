@@ -40,7 +40,8 @@ final class ExpansionEngine {
             },
             userInfo: userInfo
         ) else {
-            print("Failed to create event tap. Is Accessibility permission granted?")
+            print("[SE] ❌ Failed to create event tap. AXIsProcessTrusted=\(AXIsProcessTrusted()). "
+                  + "The app is trusted but the tap was still refused — this usually needs a full quit & relaunch.")
             return
         }
 
@@ -48,6 +49,7 @@ final class ExpansionEngine {
         let runLoopSource = CFMachPortCreateRunLoopSource(kCFAllocatorDefault, tap, 0)
         CFRunLoopAddSource(CFRunLoopGetCurrent(), runLoopSource, .commonModes)
         CGEvent.tapEnable(tap: tap, enable: true)
+        print("[SE] ✅ Event tap created and enabled — now watching the keyboard.")
     }
 
     // MARK: - Event handling
