@@ -14,8 +14,9 @@ struct TabulaApp: App {
                 SnippetListView()
             }
             .environmentObject(appDelegate.store)
-            .frame(minWidth: 560, minHeight: 540)
+            .frame(minWidth: 560, idealWidth: 640, maxWidth: 900,
+                   minHeight: 540, idealHeight: 560, maxHeight: 760)
         }
-        .windowResizability(.contentMinSize)
+        .windowResizability(.contentSize)
     }
 }
