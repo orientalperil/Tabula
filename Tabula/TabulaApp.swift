@@ -18,5 +18,11 @@ struct TabulaApp: App {
                    minHeight: 540, idealHeight: 560, maxHeight: 760)
         }
         .windowResizability(.contentSize)
+        .commands {
+            // There's only ever one editor window, so drop the
+            // File > New Window item (and its ⌘N shortcut) that
+            // WindowGroup adds by default
+            CommandGroup(replacing: .newItem) { }
+        }
     }
 }
