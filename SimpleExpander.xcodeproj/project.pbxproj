@@ -11,6 +11,8 @@
 		1E641B9717B6A4A226F62156 /* SnippetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */; };
 		6DA8C4050FF7F74E88E74C4E /* SimpleExpanderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA1DDE69895085B6E3A7087 /* SimpleExpanderApp.swift */; };
 		875C01DE0320054533C3241A /* SnippetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C2B5FC9C603D58790B2219 /* SnippetListView.swift */; };
+		AA02000000000000000001 /* PermissionsMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01000000000000000001 /* PermissionsMonitor.swift */; };
+		AA02000000000000000002 /* PermissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01000000000000000002 /* PermissionsView.swift */; };
 		9CC6A9A19F9D0D4F05868B13 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 17E28FF07D5AA917786D4583 /* Assets.xcassets */; };
 		EE9D414D8BD2DCE1399E3D8F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6953D7D80BB93984E8F7ECEA /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
@@ -24,6 +26,8 @@
 		9F5915D47A3C71DEE7958247 /* SimpleExpander.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SimpleExpander.entitlements; sourceTree = "<group>"; };
 		C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetStore.swift; sourceTree = "<group>"; };
 		F4C2B5FC9C603D58790B2219 /* SnippetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetListView.swift; sourceTree = "<group>"; };
+		AA01000000000000000001 /* PermissionsMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsMonitor.swift; sourceTree = "<group>"; };
+		AA01000000000000000002 /* PermissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsView.swift; sourceTree = "<group>"; };
 		FA40A2B7437C2E6A957FFFE0 /* SimpleExpander.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimpleExpander.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -62,6 +66,8 @@
 				88BBB5E7D0740EEA80B9EB0D /* ExpansionEngine.swift */,
 				C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */,
 				F4C2B5FC9C603D58790B2219 /* SnippetListView.swift */,
+				AA01000000000000000001 /* PermissionsMonitor.swift */,
+				AA01000000000000000002 /* PermissionsView.swift */,
 				17E28FF07D5AA917786D4583 /* Assets.xcassets */,
 				39E49E8227C72C87164F7421 /* Info.plist */,
 				9F5915D47A3C71DEE7958247 /* SimpleExpander.entitlements */,
@@ -143,6 +149,8 @@
 				01F0C4465250862F2A443791 /* ExpansionEngine.swift in Sources */,
 				1E641B9717B6A4A226F62156 /* SnippetStore.swift in Sources */,
 				875C01DE0320054533C3241A /* SnippetListView.swift in Sources */,
+				AA02000000000000000001 /* PermissionsMonitor.swift in Sources */,
+				AA02000000000000000002 /* PermissionsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

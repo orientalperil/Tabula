@@ -9,9 +9,12 @@ struct SimpleExpanderApp: App {
         // The snippet editor lives here; the expansion engine runs in the
         // background, started by the AppDelegate.
         WindowGroup("SimpleExpander") {
-            SnippetListView()
-                .environmentObject(appDelegate.store)
-                .frame(minWidth: 560, minHeight: 440)
+            VStack(spacing: 0) {
+                PermissionsView(permissions: appDelegate.permissions)
+                SnippetListView()
+            }
+            .environmentObject(appDelegate.store)
+            .frame(minWidth: 560, minHeight: 540)
         }
         .windowResizability(.contentMinSize)
     }

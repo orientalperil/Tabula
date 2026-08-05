@@ -4,52 +4,42 @@ import SwiftUI
 final class AppDelegate: NSObject, NSApplicationDelegate {
 
     let store = SnippetStore()
+    let permissions = PermissionsMonitor()
     private var engine: ExpansionEngine!
 
-    private var permissionTimer: Timer?
-    private var engineStarted = false
+    private var pollTimer: Timer?
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         // .regular = normal app: shows in the Dock and has a menu bar.
         NSApp.setActivationPolicy(.regular)
 
         engine = ExpansionEngine(store: store)
-        startEngineWhenTrusted()
+
+        permissions.requestAccessibility()
+
+        // Poll so flipping a toggle in System Settings takes effect right away.
+        pollTimer = Timer.scheduledTimer(withTimeInterval: 1.0, repeats: true) { [weak self] _ in
+            self?.tick()
+        }
+        tick()
     }
 
-    /// Starts the keyboard watcher as soon as Accessibility permission is granted.
-    /// The tap can only be created *after* the app is trusted, so if it isn't yet,
-    /// we prompt once and then poll — this way flipping the toggle in System Settings
-    /// takes effect immediately, with no need to quit and relaunch.
-    private func startEngineWhenTrusted() {
-        if AXIsProcessTrusted() {
-            guard !engineStarted else { return }
-            engineStarted = true
-            engine.start()
+    /// Refreshes permission state and starts the engine as soon as it's possible.
+    /// If the tap is still refused we simply keep polling and retry.
+    private func tick() {
+        permissions.refresh()
+
+        if engine.isRunning {
+            permissions.tapRunning = true
             return
         }
 
-        // Not trusted yet: show the system prompt once…
-        let opts = [kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String: true]
-        _ = AXIsProcessTrustedWithOptions(opts as CFDictionary)
-        print("Accessibility not yet granted. Turn SimpleExpander ON in "
-              + "System Settings → Privacy & Security → Accessibility. "
-              + "It will start automatically — no relaunch needed.")
-
-        // …then poll until the toggle is flipped, and start the moment it is.
-        permissionTimer?.invalidate()
-        permissionTimer = Timer.scheduledTimer(withTimeInterval: 1.0, repeats: true) { [weak self] timer in
-            guard let self else { timer.invalidate(); return }
-            if AXIsProcessTrusted() {
-                timer.invalidate()
-                self.permissionTimer = nil
-                if !self.engineStarted {
-                    self.engineStarted = true
-                    self.engine.start()
-                    print("Accessibility granted — expansion is now active.")
-                }
-            }
+        guard permissions.accessibility else {
+            permissions.tapRunning = false
+            return
         }
+
+        permissions.tapRunning = engine.start()
     }
 
     // Clicking the Dock icon when no window is open reopens the editor window.

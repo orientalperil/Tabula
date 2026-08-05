@@ -10,11 +10,18 @@ final class ExpansionEngine {
     private var buffer = ""                 // recent characters the user typed
     private let maxBuffer = 64
 
+    /// True once the tap exists and is enabled.
+    private(set) var isRunning = false
+
     init(store: SnippetStore) {
         self.store = store
     }
 
-    func start() {
+    /// Creates and enables the event tap. Returns false if the OS refused it,
+    /// which is what happens when the required permission is still missing.
+    @discardableResult
+    func start() -> Bool {
+        guard !isRunning else { return true }
         let mask = (1 << CGEventType.keyDown.rawValue)
         let userInfo = Unmanaged.passUnretained(self).toOpaque()
 
@@ -42,14 +49,16 @@ final class ExpansionEngine {
         ) else {
             print("[SE] ❌ Failed to create event tap. AXIsProcessTrusted=\(AXIsProcessTrusted()). "
                   + "The app is trusted but the tap was still refused — this usually needs a full quit & relaunch.")
-            return
+            return false
         }
 
         eventTap = tap
         let runLoopSource = CFMachPortCreateRunLoopSource(kCFAllocatorDefault, tap, 0)
         CFRunLoopAddSource(CFRunLoopGetCurrent(), runLoopSource, .commonModes)
         CGEvent.tapEnable(tap: tap, enable: true)
+        isRunning = true
         print("[SE] ✅ Event tap created and enabled — now watching the keyboard.")
+        return true
     }
 
     // MARK: - Event handling
@@ -77,6 +86,16 @@ final class ExpansionEngine {
         // Backspace: trim the buffer.
         if keyCode == 51 { // 51 = delete/backspace
             if !buffer.isEmpty { buffer.removeLast() }
+            return Unmanaged.passUnretained(event)
+        }
+
+        // Command/Control shortcuts (Select All, Copy, Cmd+arrow, etc.) don't insert
+        // text, but NSEvent.characters still reports a letter for them (Command/Control
+        // don't remap the character table). Treat them as a context break instead of
+        // accumulating that phantom character into the buffer.
+        if let flags = nsEvent?.modifierFlags,
+           flags.contains(.command) || flags.contains(.control) {
+            buffer = ""
             return Unmanaged.passUnretained(event)
         }
 
