@@ -9,7 +9,7 @@
 /* Begin PBXBuildFile section */
 		01F0C4465250862F2A443791 /* ExpansionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88BBB5E7D0740EEA80B9EB0D /* ExpansionEngine.swift */; };
 		1E641B9717B6A4A226F62156 /* SnippetStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */; };
-		6DA8C4050FF7F74E88E74C4E /* SimpleExpanderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA1DDE69895085B6E3A7087 /* SimpleExpanderApp.swift */; };
+		6DA8C4050FF7F74E88E74C4E /* TabulaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA1DDE69895085B6E3A7087 /* TabulaApp.swift */; };
 		875C01DE0320054533C3241A /* SnippetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4C2B5FC9C603D58790B2219 /* SnippetListView.swift */; };
 		AA02000000000000000001 /* PermissionsMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01000000000000000001 /* PermissionsMonitor.swift */; };
 		AA02000000000000000002 /* PermissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01000000000000000002 /* PermissionsView.swift */; };
@@ -20,15 +20,15 @@
 /* Begin PBXFileReference section */
 		17E28FF07D5AA917786D4583 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		39E49E8227C72C87164F7421 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		3DA1DDE69895085B6E3A7087 /* SimpleExpanderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimpleExpanderApp.swift; sourceTree = "<group>"; };
+		3DA1DDE69895085B6E3A7087 /* TabulaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabulaApp.swift; sourceTree = "<group>"; };
 		6953D7D80BB93984E8F7ECEA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		88BBB5E7D0740EEA80B9EB0D /* ExpansionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpansionEngine.swift; sourceTree = "<group>"; };
-		9F5915D47A3C71DEE7958247 /* SimpleExpander.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SimpleExpander.entitlements; sourceTree = "<group>"; };
+		9F5915D47A3C71DEE7958247 /* Tabula.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Tabula.entitlements; sourceTree = "<group>"; };
 		C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetStore.swift; sourceTree = "<group>"; };
 		F4C2B5FC9C603D58790B2219 /* SnippetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnippetListView.swift; sourceTree = "<group>"; };
 		AA01000000000000000001 /* PermissionsMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsMonitor.swift; sourceTree = "<group>"; };
 		AA01000000000000000002 /* PermissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsView.swift; sourceTree = "<group>"; };
-		FA40A2B7437C2E6A957FFFE0 /* SimpleExpander.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimpleExpander.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA40A2B7437C2E6A957FFFE0 /* Tabula.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tabula.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -45,7 +45,7 @@
 		5374513EBD49960EAD1CC990 = {
 			isa = PBXGroup;
 			children = (
-				CA2846B419871A7336D6533C /* SimpleExpander */,
+				CA2846B419871A7336D6533C /* Tabula */,
 				ADE71554FC6D7030F2854703 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -53,15 +53,15 @@
 		ADE71554FC6D7030F2854703 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				FA40A2B7437C2E6A957FFFE0 /* SimpleExpander.app */,
+				FA40A2B7437C2E6A957FFFE0 /* Tabula.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		CA2846B419871A7336D6533C /* SimpleExpander */ = {
+		CA2846B419871A7336D6533C /* Tabula */ = {
 			isa = PBXGroup;
 			children = (
-				3DA1DDE69895085B6E3A7087 /* SimpleExpanderApp.swift */,
+				3DA1DDE69895085B6E3A7087 /* TabulaApp.swift */,
 				6953D7D80BB93984E8F7ECEA /* AppDelegate.swift */,
 				88BBB5E7D0740EEA80B9EB0D /* ExpansionEngine.swift */,
 				C4C9A3AEEA368C93D368AEC3 /* SnippetStore.swift */,
@@ -70,17 +70,17 @@
 				AA01000000000000000002 /* PermissionsView.swift */,
 				17E28FF07D5AA917786D4583 /* Assets.xcassets */,
 				39E49E8227C72C87164F7421 /* Info.plist */,
-				9F5915D47A3C71DEE7958247 /* SimpleExpander.entitlements */,
+				9F5915D47A3C71DEE7958247 /* Tabula.entitlements */,
 			);
-			path = SimpleExpander;
+			path = Tabula;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		0240DE6473ABB4561A207594 /* SimpleExpander */ = {
+		0240DE6473ABB4561A207594 /* Tabula */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 67BCF51F075FA12A596720AD /* Build configuration list for PBXNativeTarget "SimpleExpander" */;
+			buildConfigurationList = 67BCF51F075FA12A596720AD /* Build configuration list for PBXNativeTarget "Tabula" */;
 			buildPhases = (
 				5B52BD3F535761BF7F709C18 /* Sources */,
 				7603E8B916DF4E3E34624FF1 /* Frameworks */,
@@ -90,9 +90,9 @@
 			);
 			dependencies = (
 			);
-			name = SimpleExpander;
-			productName = SimpleExpander;
-			productReference = FA40A2B7437C2E6A957FFFE0 /* SimpleExpander.app */;
+			name = Tabula;
+			productName = Tabula;
+			productReference = FA40A2B7437C2E6A957FFFE0 /* Tabula.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -110,7 +110,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 908C4CFCCCA4AE44946BEB66 /* Build configuration list for PBXProject "SimpleExpander" */;
+			buildConfigurationList = 908C4CFCCCA4AE44946BEB66 /* Build configuration list for PBXProject "Tabula" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -123,7 +123,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				0240DE6473ABB4561A207594 /* SimpleExpander */,
+				0240DE6473ABB4561A207594 /* Tabula */,
 			);
 		};
 /* End PBXProject section */
@@ -144,7 +144,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6DA8C4050FF7F74E88E74C4E /* SimpleExpanderApp.swift in Sources */,
+				6DA8C4050FF7F74E88E74C4E /* TabulaApp.swift in Sources */,
 				EE9D414D8BD2DCE1399E3D8F /* AppDelegate.swift in Sources */,
 				01F0C4465250862F2A443791 /* ExpansionEngine.swift in Sources */,
 				1E641B9717B6A4A226F62156 /* SnippetStore.swift in Sources */,
@@ -189,20 +189,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = SimpleExpander/SimpleExpander.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Tabula/Tabula.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 23UD5464HW;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = SimpleExpander/Info.plist;
+				INFOPLIST_FILE = Tabula/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.SimpleExpander;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Tabula;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMISSION_MODE = wholemodule;
 			};
@@ -213,20 +213,20 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = SimpleExpander/SimpleExpander.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Tabula/Tabula.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 23UD5464HW;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = SimpleExpander/Info.plist;
+				INFOPLIST_FILE = Tabula/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.SimpleExpander;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.Tabula;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMISSION_MODE = wholemodule;
 			};
@@ -255,7 +255,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		67BCF51F075FA12A596720AD /* Build configuration list for PBXNativeTarget "SimpleExpander" */ = {
+		67BCF51F075FA12A596720AD /* Build configuration list for PBXNativeTarget "Tabula" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				741CB895AB8116AFB85D6369 /* Debug */,
@@ -264,7 +264,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		908C4CFCCCA4AE44946BEB66 /* Build configuration list for PBXProject "SimpleExpander" */ = {
+		908C4CFCCCA4AE44946BEB66 /* Build configuration list for PBXProject "Tabula" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				58FE97B659808DD5F1B1E931 /* Debug */,

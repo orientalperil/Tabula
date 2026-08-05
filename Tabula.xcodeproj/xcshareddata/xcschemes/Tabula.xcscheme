@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "0240DE6473ABB4561A207594"
-               BuildableName = "SimpleExpander.app"
-               BlueprintName = "SimpleExpander"
-               ReferencedContainer = "container:SimpleExpander.xcodeproj">
+               BuildableName = "Tabula.app"
+               BlueprintName = "Tabula"
+               ReferencedContainer = "container:Tabula.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,9 +45,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "0240DE6473ABB4561A207594"
-            BuildableName = "SimpleExpander.app"
-            BlueprintName = "SimpleExpander"
-            ReferencedContainer = "container:SimpleExpander.xcodeproj">
+            BuildableName = "Tabula.app"
+            BlueprintName = "Tabula"
+            ReferencedContainer = "container:Tabula.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -62,9 +62,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "0240DE6473ABB4561A207594"
-            BuildableName = "SimpleExpander.app"
-            BlueprintName = "SimpleExpander"
-            ReferencedContainer = "container:SimpleExpander.xcodeproj">
+            BuildableName = "Tabula.app"
+            BlueprintName = "Tabula"
+            ReferencedContainer = "container:Tabula.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

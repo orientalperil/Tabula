@@ -15,7 +15,7 @@ final class SnippetStore: ObservableObject {
     private let fileURL: URL = {
         let dir = FileManager.default.urls(for: .applicationSupportDirectory,
                                            in: .userDomainMask)[0]
-            .appendingPathComponent("SimpleExpander", isDirectory: true)
+            .appendingPathComponent("Tabula", isDirectory: true)
         try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
         return dir.appendingPathComponent("snippets.json")
     }()

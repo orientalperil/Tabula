@@ -18,13 +18,13 @@ struct PermissionsView: View {
 
             PermissionRow(
                 title: "Accessibility",
-                detail: "Required. Lets SimpleExpander watch for your trigger and swallow the Tab key.",
+                detail: "Required. Lets Tabula watch for your trigger and swallow the Tab key.",
                 granted: permissions.accessibility,
                 openSettings: permissions.openAccessibilitySettings
             )
 
             if !allGood {
-                Text("After switching a toggle on, macOS may require you to quit and reopen SimpleExpander for it to take effect.")
+                Text("After switching a toggle on, macOS may require you to quit and reopen Tabula for it to take effect.")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }

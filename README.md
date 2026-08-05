@@ -1,11 +1,11 @@
-# SimpleExpander — ready-to-run Xcode project
+# Tabula — ready-to-run Xcode project
 
 A tiny TextExpander clone. Type a trigger like `addr` in any app, press **Tab**, and it expands.
 
 ## Run it (that's basically it)
 
 1. Unzip this folder.
-2. Double-click **SimpleExpander.xcodeproj** — it opens in Xcode.
+2. Double-click **Tabula.xcodeproj** — it opens in Xcode.
 3. Press the **▶︎ Run** button (top-left), or hit **⌘R**.
 
 The app launches with a **window** and shows up in your **Dock** like any normal Mac app. The window is the snippet editor.
@@ -16,7 +16,7 @@ Because the app watches your keyboard, macOS requires Accessibility permission.
 
 1. On first launch a dialog appears — click **Open System Settings**.
 2. Go to **Privacy & Security → Accessibility**.
-3. Turn the switch **ON** for **SimpleExpander** (when you run from Xcode it may be listed as **Xcode** — turn that on too).
+3. Turn the switch **ON** for **Tabula** (when you run from Xcode it may be listed as **Xcode** — turn that on too).
 4. **Stop and Run again** (⌘R). Permissions only take effect after a relaunch.
 
 ## Use it
@@ -30,7 +30,7 @@ Because the app watches your keyboard, macOS requires Accessibility permission.
 
 Snippets are saved as a plain JSON file on your Mac at:
 
-    ~/Library/Application Support/SimpleExpander/snippets.json
+    ~/Library/Application Support/Tabula/snippets.json
 
 - `~` means your home folder (e.g. `/Users/yourname`).
 - The `Library` folder is hidden by default in Finder. To open it: in Finder choose **Go → Go to Folder…** (⇧⌘G) and paste the path above, or hold **Option** while clicking the **Go** menu to reveal **Library**.
@@ -44,12 +44,12 @@ As you type, the app keeps a small buffer of the current "word" — it resets on
 
 ## If Xcode complains about signing
 
-- Select the blue **SimpleExpander** project → **Signing & Capabilities** tab.
+- Select the blue **Tabula** project → **Signing & Capabilities** tab.
 - Under **Team**, pick your name (or "Add an Account…" and sign in with any free Apple ID). Xcode auto-manages a local signing certificate; no paid developer account needed to run on your own Mac.
 
 ## Notes
 
-- The App Sandbox is intentionally **off** (see `SimpleExpander.entitlements`) — a system-wide keyboard tap cannot run sandboxed.
+- The App Sandbox is intentionally **off** (see `Tabula.entitlements`) — a system-wide keyboard tap cannot run sandboxed.
 - Minimum macOS: 13.0 (Ventura).
 
 ## Troubleshooting
